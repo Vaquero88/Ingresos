@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ingresos-vaquero-pwa-v24';
+const CACHE_NAME = 'ingresos-vaquero-pwa-v25';
 const APP_FILES = [
   './index.html',
   './manifest.webmanifest',
